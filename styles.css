@@ -62,7 +62,7 @@ h3{font-size:1.6rem;color:var(--oliva);margin-bottom:.6rem}
 .bloque{background:#fff;padding:2rem;border-radius:14px;border-top:3px solid var(--lila)}
 
 /* ESPECIALISTA */
-.especialista{display:grid;grid-template-columns:340px 1fr;gap:3rem;align-items:center}
+.especialista{display:grid;grid-template-columns:390px 1fr;gap:3rem;align-items:center}
 .especialista h2{text-align:left;margin-bottom:1rem}
 .especialista__foto{position:relative;aspect-ratio:4/5;border-radius:200px 200px 14px 14px;background:linear-gradient(160deg,var(--lila),var(--tono));display:grid;place-items:center;color:#fff;overflow:hidden}
 .especialista__foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
