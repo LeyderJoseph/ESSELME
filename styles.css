@@ -1,0 +1,117 @@
+/* ===== COLORES (sacados del logo) – cámbialos aquí ===== */
+:root{
+  --crema:#f6f0ea; --tono:#ece2ea; --lila:#b79cc4; --ciruela:#6a5578;
+  --oliva:#6b6a3a; --texto:#3d3544;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Montserrat',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:var(--sans);color:var(--texto);background:var(--crema);line-height:1.7}
+a{color:var(--ciruela)}
+h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15}
+h2{font-size:clamp(2rem,4vw,2.8rem);color:var(--ciruela);text-align:center;margin-bottom:2.5rem}
+h3{font-size:1.6rem;color:var(--oliva);margin-bottom:.6rem}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:.8rem 5vw;background:rgba(246,240,234,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--tono)}
+.nav__marca{font-family:var(--serif);font-size:1.7rem;font-weight:600;text-decoration:none;color:var(--ciruela)}
+.nav__links{display:flex;gap:1.6rem;align-items:center}
+.nav__links a{text-decoration:none;font-size:.85rem;color:var(--texto)}
+.nav__links a:hover{color:var(--ciruela)}
+.nav__toggle{display:none;background:none;border:0;font-size:1.6rem;color:var(--ciruela);cursor:pointer}
+
+/* BOTONES */
+.btn{display:inline-block;padding:.85rem 1.8rem;border:1px solid var(--ciruela);border-radius:999px;background:var(--ciruela);color:#fff!important;font:500 .9rem var(--sans);text-decoration:none;cursor:pointer;transition:background .25s,transform .2s}
+.btn:hover{background:var(--oliva);border-color:var(--oliva);transform:translateY(-2px)}
+.btn--linea{background:transparent;color:var(--ciruela)!important}
+.btn--sm{padding:.5rem 1.2rem}
+:focus-visible{outline:3px solid var(--lila);outline-offset:3px}
+
+/* HERO */
+.hero{text-align:center;padding:5rem 5vw 6rem;background:radial-gradient(circle at 50% 0,#fff 0,var(--crema) 70%)}
+.hero__logo{
+  width:min(560px,92%);
+
+  /* Profesor: la máscara funciona como una plantilla. Donde es negra (#000) la imagen
+     se ve, y donde es transparent desaparece. Así difumino solo el 7% de cada borde
+     y el recuadro beige se funde con la página. */
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 0, #000 7%, #000 93%, transparent 100%),
+    linear-gradient(to bottom, transparent 0, #000 7%, #000 93%, transparent 100%);
+  mask-image:
+    linear-gradient(to right, transparent 0, #000 7%, #000 93%, transparent 100%),
+    linear-gradient(to bottom, transparent 0, #000 7%, #000 93%, transparent 100%);
+
+  /* Profesor: "intersect" combina las dos máscaras, así los cuatro bordes
+     quedan difuminados a la vez. */
+  -webkit-mask-composite:source-in;
+  mask-composite:intersect;
+
+  animation:aparece 1.2s ease both;
+}
+
+.hero__texto{max-width:560px;margin:1.5rem auto 2rem;font-size:1.05rem}
+.hero__acciones{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+@keyframes aparece{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+
+/* SECCIONES */
+.seccion{padding:5rem 5vw}
+.seccion--tono{background:var(--tono)}
+.dos-col,.grid,.especialista,.carrusel{max-width:1000px;margin:0 auto}
+.dos-col{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.bloque{background:#fff;padding:2rem;border-radius:14px;border-top:3px solid var(--lila)}
+
+/* ESPECIALISTA */
+.especialista{display:grid;grid-template-columns:340px 1fr;gap:3rem;align-items:center}
+.especialista h2{text-align:left;margin-bottom:1rem}
+.especialista__foto{position:relative;aspect-ratio:4/5;border-radius:200px 200px 14px 14px;background:linear-gradient(160deg,var(--lila),var(--tono));display:grid;place-items:center;color:#fff;overflow:hidden}
+.especialista__foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.nombre{margin-bottom:0}
+.cargo{color:var(--oliva);font-weight:500;margin-bottom:1rem}
+.lista{margin-top:1rem;padding-left:1.2rem}
+.lista li::marker{color:var(--lila)}
+
+/* POR QUÉ */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:2rem}
+.item{padding-left:1.2rem;border-left:2px solid var(--lila)}
+.item h3{font-size:1.4rem}
+
+/* CARRUSEL */
+.carrusel{max-width:700px;text-align:center}
+.carrusel__cita{min-height:190px;transition:opacity .4s}
+.carrusel__cita.sale{opacity:0}
+#cita-texto{font:italic 500 1.6rem/1.4 var(--serif);color:var(--ciruela)}
+#cita-autor{margin-top:1rem;font-size:.9rem;color:var(--oliva);font-weight:600}
+/* Profesor: foto redonda con borde lila; margin auto la centra */
+.carrusel__foto{width:84px;height:84px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 1rem;border:3px solid var(--lila);box-shadow:0 6px 18px rgba(106,85,120,.25)}
+
+/* Profesor: ::before dibuja las 5 estrellas arriba del nombre sin tocar el HTML */
+#cita-autor::before{content:"★★★★★";display:block;letter-spacing:3px;color:#c9a24b;margin-bottom:.3rem}
+
+.carrusel__ctrl{display:flex;justify-content:center;align-items:center;gap:1rem;margin-top:1.5rem}
+.carrusel__ctrl button{width:40px;height:40px;border-radius:50%;border:1px solid var(--ciruela);background:none;color:var(--ciruela);font-size:1.3rem;cursor:pointer}
+.carrusel__ctrl button:hover{background:var(--ciruela);color:#fff}
+.puntos{display:flex;gap:.5rem}
+.puntos button{width:10px;height:10px;padding:0;border:0;background:var(--lila);opacity:.4}
+.puntos button.activo{opacity:1;background:var(--ciruela)}
+
+/* FORMULARIO */
+.form{display:grid;gap:1rem}
+.form label{display:grid;gap:.3rem;font-size:.85rem;font-weight:500}
+.form input,.form textarea{padding:.75rem;border:1px solid #d8cde0;border-radius:8px;font:inherit;background:var(--crema)}
+.form .error{border-color:#b3394a}
+.form__msg{font-size:.9rem;min-height:1.4em}
+.form__msg.ok{color:var(--oliva)} .form__msg.mal{color:#b3394a}
+
+.pie{text-align:center;padding:2rem;background:var(--ciruela);color:#fff;font-size:.85rem}
+
+/* RESPONSIVE */
+@media(max-width:800px){
+  .nav__toggle{display:block}
+  .nav__links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:1.2rem;background:var(--crema);border-bottom:1px solid var(--tono)}
+  .nav__links.abierto{display:flex}
+  .dos-col,.especialista{grid-template-columns:1fr}
+  .especialista__foto{max-width:300px;margin:0 auto}
+  .especialista h2{text-align:center}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

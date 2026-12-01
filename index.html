@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esselme | Estética y Bienestar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a href="#inicio" class="nav__marca">ESSELME</a>
+  <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  <nav class="nav__links">
+    <a href="#nosotros">Nosotros</a>
+    <a href="#especialista">Especialista</a>
+    <a href="#porque">Por qué elegirnos</a>
+    <a href="#opiniones">Opiniones</a>
+    <a href="#contacto" class="btn btn--sm">Agenda tu cita</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <img src="/logo.jpeg" alt="Logo Esselme Estética y Bienestar" class="hero__logo">
+    <p class="hero__texto">Tratamientos faciales y corporales con respaldo científico, pensados para que te veas y te sientas bien.</p>
+    <div class="hero__acciones">
+      <a href="#contacto" class="btn">Agenda tu valoración</a>
+      <a href="#nosotros" class="btn btn--linea">Conoce Esselme</a>
+    </div>
+  </section>
+
+  <!-- MISIÓN Y VISIÓN (EDITA LOS TEXTOS AQUÍ) -->
+  <section id="nosotros" class="seccion">
+    <h2>Quiénes somos</h2>
+    <div class="dos-col">
+      <article class="bloque">
+        <h3>Misión</h3>
+        <p>Cuidar la piel y el bienestar de cada persona con tratamientos seguros, personalizados y respaldados por la ciencia, en un espacio de confianza y trato cercano.</p>
+      </article>
+      <article class="bloque">
+        <h3>Visión</h3>
+        <p>Ser un referente en estética y bienestar en nuestra región, reconocido por resultados reales, atención honesta y actualización constante.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ESPECIALISTA (CAMBIA LA FOTO EN img/cosmetologa.jpg Y EL TEXTO) -->
+  <section id="especialista" class="seccion seccion--tono">
+    <div class="especialista">
+      <div class="especialista__foto">
+        <span>Foto de la cosmetóloga</span>
+        <img src="img/cosmetologa.jpg" alt="Cosmetóloga de Esselme" onerror="this.remove()">
+      </div>
+      <div>
+        <h2>Conoce a tu especialista</h2>
+        <h3 class="nombre">Nombre de la cosmetóloga</h3>
+        <p class="cargo">Cosmetóloga y esteticista</p>
+        <p>Escribe aquí una breve presentación: su formación, años de experiencia y la forma en que acompaña a cada paciente. Una valoración inicial permite entender tu piel y diseñar un plan a tu medida.</p>
+        <ul class="lista">
+          <li>Formación profesional en cosmetología y estética</li>
+          <li>Valoración personalizada antes de cada tratamiento</li>
+          <li>Actualización continua en técnicas y equipos</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUÉ ESCOGERNOS -->
+  <section id="porque" class="seccion">
+    <h2>Por qué elegirnos</h2>
+    <div class="grid">
+      <article class="item"><h3>Respaldo científico</h3><p>Protocolos basados en evidencia y productos de calidad comprobada.</p></article>
+      <article class="item"><h3>Atención personalizada</h3><p>Cada plan se diseña según tu tipo de piel, tu objetivo y tu ritmo.</p></article>
+      <article class="item"><h3>Seguridad e higiene</h3><p>Cabinas esterilizadas y procedimientos con estándares estrictos.</p></article>
+      <article class="item"><h3>Resultados visibles</h3><p>Seguimiento de tu progreso para que veas y sientas el cambio.</p></article>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS (EDITA LOS TEXTOS EN script.js → testimonios) -->
+  <section id="opiniones" class="seccion seccion--tono">
+    <h2>Lo que dicen nuestras clientas</h2>
+    <div class="carrusel" aria-live="polite">
+  <blockquote class="carrusel__cita">
+  <!-- Profesor: agregué un <img> vacío; el JS le pone la foto de cada cliente -->
+  <img id="cita-foto" class="carrusel__foto" alt="">
+  <p id="cita-texto"></p>
+  <footer id="cita-autor"></footer>
+</blockquote>
+      <div class="carrusel__ctrl">
+        <button id="prev" aria-label="Anterior">‹</button>
+        <div id="puntos" class="puntos"></div>
+        <button id="next" aria-label="Siguiente">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="seccion">
+    <h2>Contáctanos</h2>
+    <div class="dos-col">
+      <div class="bloque">
+        <h3>Escríbenos o visítanos</h3>
+        <p><strong>Teléfono / WhatsApp:</strong><br><a id="link-tel" href="#">320 252 4301</a></p>
+        <p><strong>Instagram:</strong><br><a id="link-ig" href="#" target="_blank" rel="noopener">@esselme</a></p>
+        <p><strong>Horario:</strong><br>Lunes a sábado, con cita previa</p>
+      </div>
+      <form id="form" class="bloque form" novalidate>
+        <label>Nombre<input type="text" name="nombre" required autocomplete="name"></label>
+        <label>Teléfono<input type="tel" name="telefono" required autocomplete="tel"></label>
+        <label>Correo (opcional)<input type="email" name="correo" autocomplete="email"></label>
+        <label>Mensaje<textarea name="mensaje" rows="4" required></textarea></label>
+        <button type="submit" class="btn">Enviar mensaje</button>
+        <p id="form-msg" class="form__msg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">© <span id="anio"></span> Esselme · Estética y Bienestar</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
