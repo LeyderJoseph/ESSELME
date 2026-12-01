@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Esselme | Estética y Bienestar</title>
+<title>Esselme | Cosmetología y Estética</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
@@ -25,7 +25,7 @@
 <main>
   <!-- HERO -->
   <section id="inicio" class="hero">
-    <img src="/logo.jpeg" alt="Logo Esselme Estética y Bienestar" class="hero__logo">
+    <img src="logo.png" alt="Esselme, cosmetología y estética" class="hero__logo">
     <p class="hero__texto">Tratamientos faciales y corporales con respaldo científico, pensados para que te veas y te sientas bien.</p>
     <div class="hero__acciones">
       <a href="#contacto" class="btn">Agenda tu valoración</a>
@@ -33,33 +33,41 @@
     </div>
   </section>
 
-  <!-- MISIÓN Y VISIÓN (EDITA LOS TEXTOS AQUÍ) -->
+  <!-- MISIÓN Y VISIÓN -->
   <section id="nosotros" class="seccion">
     <h2>Quiénes somos</h2>
-    <div class="dos-col">
-      <article class="bloque">
+    <div class="mv">
+      <article class="mv__card">
         <h3>Misión</h3>
-        <p>Esselme es un estudio profesional enfocado en el cuidado facial y el bienestar integral. A través de conocimientos especializados en cosmetología y estética, incorporamos tecnologías de vanguardia y procedimientos no invasivos, seguros, y orientados a responder a las necesidades particulares de cada piel.<br>Nos comprometemos a brindar experiencias de atención personalizada que integren eficiencia, asesoría profesional y seguimiento posterior a cada servicio, en un ambiente diseñado para promover el bienestar, el autocuidado, la confianza y el equilibrio entre mente y cuerpo.<br>Desarrollamos nuestra labor bajo los principios de ética, integridad, eficiencia e innovación, reconociendo que cada piel es única y merece un cuidado consciente, responsable y especializado.</p>
+        <p>Esselme es un estudio profesional enfocado en el cuidado facial y el bienestar integral. A través de conocimientos especializados en cosmetología y estética, incorporamos tecnologías de vanguardia y procedimientos no invasivos, seguros, y orientados a responder a las necesidades particulares de cada piel.</p>
+        <p>Nos comprometemos a brindar experiencias de atención personalizada que integren eficiencia, asesoría profesional y seguimiento posterior a cada servicio, en un ambiente diseñado para promover el bienestar, el autocuidado, la confianza y el equilibrio entre mente y cuerpo.</p>
+        <p>Desarrollamos nuestra labor bajo los principios de ética, integridad, eficiencia e innovación, reconociendo que cada piel es única y merece un cuidado consciente, responsable y especializado.</p>
       </article>
-      <article class="bloque">
+      <article class="mv__card">
         <h3>Visión</h3>
-        <p>Para el año 2030, Esselme se proyecta como un centro clínico de estética no invasiva en Colombia, destacándose por su especialización en el cuidado facial, la innovación de sus protocolos con alianzas estratégicas del sector de la salud y la excelencia de sus experiencias premium. Aspiramos a consolidar un modelo empresarial sostenible, ampliar nuestra presencia en el mercado y desarrollar una línea propia de productos cosméticos inspirados en la combinación de ingredientes colombianos y tendencias de la cosmética coreana, especialmente orientados al cuidado de pieles con resequedad y alteraciones de la queratinización.</p>
+        <p>Para el año 2030, Esselme se proyecta como un centro clínico de estética no invasiva en Colombia, destacándose por su especialización en el cuidado facial, la innovación de sus protocolos con alianzas estratégicas del sector de la salud y la excelencia de sus experiencias premium.</p>
+        <p class="mv__sub">Aspiramos a:</p>
+        <ul class="mv__lista">
+          <li>Consolidar un modelo empresarial sostenible.</li>
+          <li>Ampliar nuestra presencia en el mercado.</li>
+          <li>Desarrollar una línea propia de productos cosméticos inspirados en la combinación de ingredientes colombianos y tendencias de la cosmética coreana, especialmente orientados al cuidado de pieles con resequedad y alteraciones de la queratinización.</li>
+        </ul>
       </article>
     </div>
   </section>
 
-  <!-- ESPECIALISTA (CAMBIA LA FOTO EN img/cosmetologa.jpg Y EL TEXTO) -->
+  <!-- ESPECIALISTA -->
   <section id="especialista" class="seccion seccion--tono">
     <div class="especialista">
       <div class="especialista__foto">
         <span>Foto de la cosmetóloga</span>
-        <img src="/LUZ.jpeg" alt="Cosmetóloga de Esselme" onerror="this.remove()">
+        <img src="LUZ.jpeg" alt="Cosmetóloga de Esselme" onerror="this.remove()">
       </div>
       <div>
         <h2>Conoce a tu especialista</h2>
-        <h3 class="nombre">Nombre de la cosmetóloga</h3>
+        <h3 class="nombre">Luz Serrano</h3>
         <p class="cargo">Cosmetóloga y esteticista</p>
-        <p>Escribe aquí una breve presentación: su formación, años de experiencia y la forma en que acompaña a cada paciente. Una valoración inicial permite entender tu piel y diseñar un plan a tu medida.</p>
+        <p class="especialista__descripcion">Cosmetóloga y esteticista, apasionada por el cuidado de la piel y el bienestar integral. Mi enfoque se basa en comprender las necesidades y características de cada piel para ofrecer tratamientos personalizados, seguros y acordes con sus objetivos. Me mantengo en constante actualización en técnicas, procedimientos y equipos estéticos, buscando brindar una atención cuidadosa, profesional y enfocada en resaltar la belleza natural de cada persona.</p>
         <ul class="lista">
           <li>Formación profesional en cosmetología y estética</li>
           <li>Valoración personalizada antes de cada tratamiento</li>
@@ -80,16 +88,15 @@
     </div>
   </section>
 
-  <!-- TESTIMONIOS (EDITA LOS TEXTOS EN script.js → testimonios) -->
+  <!-- TESTIMONIOS (edita los textos en script.js → testimonios) -->
   <section id="opiniones" class="seccion seccion--tono">
     <h2>Lo que dicen nuestras clientas</h2>
     <div class="carrusel" aria-live="polite">
-  <blockquote class="carrusel__cita">
-  <!-- Profesor: agregué un <img> vacío; el JS le pone la foto de cada cliente -->
-  <img id="cita-foto" class="carrusel__foto" alt="">
-  <p id="cita-texto"></p>
-  <footer id="cita-autor"></footer>
-</blockquote>
+      <blockquote class="carrusel__cita">
+        <img id="cita-foto" class="carrusel__foto" alt="">
+        <p id="cita-texto"></p>
+        <footer id="cita-autor"></footer>
+      </blockquote>
       <div class="carrusel__ctrl">
         <button id="prev" aria-label="Anterior">‹</button>
         <div id="puntos" class="puntos"></div>
@@ -100,27 +107,58 @@
 
   <!-- CONTACTO -->
   <section id="contacto" class="seccion">
-    <h2>Contáctanos</h2>
-    <div class="dos-col">
+    <h2>Agenda tu cita</h2>
+    <div class="contacto">
       <div class="bloque">
-        <h3>Escríbenos o visítanos</h3>
-        <p><strong>Teléfono / WhatsApp:</strong><br><a id="link-tel" href="#">320 252 4301</a></p>
-        <p><strong>Instagram:</strong><br><a id="link-ig" href="#" target="_blank" rel="noopener">@esselme</a></p>
-        <p><strong>Horario:</strong><br>Lunes a sábado, con cita previa</p>
+        <h3>Escríbenos</h3>
+        <div class="redes">
+          <a class="red" id="link-wa" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.3-.15-1.263-.465-2.403-1.485-.888-.795-1.484-1.77-1.66-2.07-.174-.3-.019-.465.13-.615.136-.135.301-.345.451-.523.146-.181.194-.301.297-.496.1-.21.049-.375-.025-.524-.075-.15-.672-1.62-.922-2.206-.24-.584-.487-.51-.672-.51-.172-.015-.371-.015-.571-.015-.2 0-.523.074-.797.359-.273.3-1.045 1.02-1.045 2.475s1.07 2.865 1.219 3.075c.149.18 2.095 3.195 5.076 4.483.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.123-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            <span><strong>WhatsApp</strong><small id="txt-wa">+57 320 252 4301</small></span>
+          </a>
+          <a class="red" id="link-ig" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            <span><strong>Instagram</strong><small id="txt-ig">@esselme.estetica</small></span>
+          </a>
+        </div>
+        <p class="horario"><strong>Horario:</strong><br>Lunes a sábado, con cita previa</p>
       </div>
+
       <form id="form" class="bloque form" novalidate>
+        <h3>Reserva tu valoración</h3>
         <label>Nombre<input type="text" name="nombre" required autocomplete="name"></label>
         <label>Teléfono<input type="tel" name="telefono" required autocomplete="tel"></label>
         <label>Correo (opcional)<input type="email" name="correo" autocomplete="email"></label>
-        <label>Mensaje<textarea name="mensaje" rows="4" required></textarea></label>
-        <button type="submit" class="btn">Enviar mensaje</button>
+
+        <div class="campo">
+          <span class="campo__t">Escoge el día de tu cita</span>
+          <div id="ag-box" class="agenda">
+            <div class="agenda__cab">
+              <button type="button" id="ag-prev" aria-label="Mes anterior">‹</button>
+              <strong id="ag-mes"></strong>
+              <button type="button" id="ag-next" aria-label="Mes siguiente">›</button>
+            </div>
+            <div id="ag-grid" class="agenda__grid"></div>
+            <p id="ag-sel" class="agenda__sel" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <label>Franja preferida
+          <select name="franja" required>
+            <option value="">Elige una opción</option>
+            <option>Mañana</option>
+            <option>Tarde</option>
+          </select>
+        </label>
+        <label>Mensaje (opcional)<textarea name="mensaje" rows="3"></textarea></label>
+        <button type="submit" class="btn">Solicitar cita por WhatsApp</button>
         <p id="form-msg" class="form__msg" role="status"></p>
       </form>
     </div>
   </section>
 </main>
 
-<footer class="pie">© <span id="anio"></span> Esselme · Estética y Bienestar</footer>
+<footer class="pie">© <span id="anio"></span> Esselme · Cosmetología y Estética</footer>
 
 <script src="script.js"></script>
 </body>
